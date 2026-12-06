@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 09:57",
+  "updated_at": "2026-12-06 09:39",
   "sessions": [
     {
       "date": "2026-12-01 18:56",
@@ -1836,18 +1836,6 @@
       "car": "Övriga bilar",
       "kwh": 9.785,
       "cost": 14.68
-    },
-    {
-      "date": "2024-12-05 18:50",
-      "car": "Övriga bilar",
-      "kwh": 11.609,
-      "cost": 17.41
-    },
-    {
-      "date": "2024-12-05 16:05",
-      "car": "Övriga bilar",
-      "kwh": 2.035,
-      "cost": 3.05
     }
   ],
   "driving": {
